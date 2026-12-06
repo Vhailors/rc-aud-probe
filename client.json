@@ -1,0 +1,9 @@
+{
+  "client_id": "https://vhailors.github.io/rc-aud-probe/client.json",
+  "client_name": "rc-aud-probe-client",
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["client_credentials"],
+  "response_types": [],
+  "scope": ["mcp:read", "mcp:write"],
+  "redirect_uris": []
+}
