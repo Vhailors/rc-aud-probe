@@ -1,9 +1,19 @@
 {
   "client_id": "https://vhailors.github.io/rc-aud-probe/client.json",
   "client_name": "rc-aud-probe-client",
+  "redirect_uris": [
+    "http://127.0.0.1:8787/oauth/callback",
+    "http://localhost:8787/oauth/callback"
+  ],
+  "grant_types": [
+    "client_credentials",
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
   "token_endpoint_auth_method": "none",
-  "grant_types": ["client_credentials"],
-  "response_types": [],
-  "scope": ["mcp:read", "mcp:write"],
-  "redirect_uris": []
+  "software_id": "rc-aud-probe",
+  "software_version": "1.0.0"
 }
