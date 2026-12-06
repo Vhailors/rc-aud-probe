@@ -1,0 +1,27 @@
+{
+  "client_id": "https://vhailors.github.io/rc-aud-probe/client-pk.json",
+  "client_name": "rc-aud-probe-pk",
+  "redirect_uris": [
+    "http://127.0.0.1:8787/oauth/callback",
+    "http://localhost:8787/oauth/callback"
+  ],
+  "grant_types": [
+    "client_credentials"
+  ],
+  "response_types": [],
+  "token_endpoint_auth_method": "private_key_jwt",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "RSA",
+        "n": "kvLJVNlHqOAXr7mAz6cDPIH9c3bKE-CHXtya_uLzGzv9rcqvvZS9gFL0AZ4q1L05BYW-ppacRe9am5lfOS0eNF_6L6tSkfZVvTO5MOY90CiP_cNieEr-x8sfbLaMrKy-V4i-HZZKZt3VLtrFpIx9p68CkAWZafX36yU7TnrF0W8e60IE9iMKV5d1-323VGzp5YvWa5PnJAjhe3cIixrhIJjqfJbkPjhWhMfUr6CI-orhb1zv_DVY2GFAx-_57PzEuHutkOHkXqOJjninoXDWjaRU9oubn9KO1V6FysCQTv8XjXjVWy5U9-j86R6tH9Vr_vW6i333J6vru00TNutziw",
+        "e": "AQAB",
+        "alg": "RS256",
+        "use": "sig",
+        "kid": "rc-key-2"
+      }
+    ]
+  },
+  "software_id": "rc-aud-probe-pk",
+  "software_version": "1.0.0"
+}
