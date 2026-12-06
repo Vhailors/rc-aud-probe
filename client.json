@@ -13,7 +13,19 @@
   "response_types": [
     "code"
   ],
-  "token_endpoint_auth_method": "none",
+  "token_endpoint_auth_method": "private_key_jwt",
   "software_id": "rc-aud-probe",
-  "software_version": "1.0.0"
+  "software_version": "1.0.0",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "RSA",
+        "n": "zBT2WokQKONzZBwo9THtHEYYztiQIGgi5s_UX-3emYsuVnPNn0D41d1MF-YlUvrRARte3_X_SAa3tqV04-u0E0WOR_Yf6MtNm5HyoT21TWlXEB7l_loRF_tkl4c5m0PMYWJi1X1OXFNLp1yXL5TzK_GOEBHO6eMD5EPRdHf9-6YM1azMZA-7Pv-v4IYA9lqoYb_qdLryeN0f5t-c68hZ4Q7BlZPCctbRKGK4_nn6ogJNOe-N4T3knNbaT_qOH0czyWAMH4URGuj79qET6lK8LLuO6_g8qxBpBmpzw6tgVZU7gxxmLlzvGp8Yh68hnd5eG8PY7j8u7_Ll8rxBW_PtNQ",
+        "e": "AQAB",
+        "alg": "RS256",
+        "use": "sig",
+        "kid": "rc-key-1"
+      }
+    ]
+  }
 }
